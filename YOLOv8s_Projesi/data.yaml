@@ -1,0 +1,6 @@
+train: /home/hasan/projects/intrusion-detection-yolov8s/train/images
+val: /home/hasan/projects/intrusion-detection-yolov8s/valid/images
+test: /home/hasan/projects/intrusion-detection-yolov8s/test/images
+nc: 1
+names:
+  0: person
